@@ -6,7 +6,7 @@ import img3 from "../../images/pricing/img3.webp";
 
 const imgStyles = `grayscale transition-all duration-500 group-hover:scale-110 group-hover:grayscale-0`;
 
-const headingStyles = `clip-path-left group-hover:clip-path-right absolute bottom-[-1px] right-1/2 w-3/4 translate-x-1/2 bg-white py-5 text-lg font-bold text-red transition-all duration-500 group-hover:bg-red group-hover:text-white`;
+const headingStyles = `clip-path-left group-hover:clip-path-right absolute bottom-[-1px] right-1/2 w-3/4 translate-x-1/2 bg-white py-5 text-lg font-bold text-[#f2b022] transition-all duration-500 group-hover:bg-red group-hover:text-white`;
 
 function Cards() {
   return (

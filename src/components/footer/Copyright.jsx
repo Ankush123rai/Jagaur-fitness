@@ -11,7 +11,7 @@ function Copyright() {
         <Link
           to="https://www.radiustheme.com/"
           target="_blank"
-          className="focus text-red"
+          className="focus text-[#f2b022]"
         >
           RadiusTheme
         </Link>

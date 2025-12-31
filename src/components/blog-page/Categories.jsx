@@ -1,4 +1,4 @@
-const btnStyles = `self-start font-medium transition-all hover:text-red`;
+const btnStyles = `self-start font-medium transition-all hover:text-[#f2b022]`;
 
 function Categories() {
   return (

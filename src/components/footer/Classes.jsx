@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-const linkStyles = `focus font-medium text-gray-300 transition-all duration-300 hover:ml-2 hover:text-red`;
+const linkStyles = `focus font-medium text-gray-300 transition-all duration-300 hover:ml-2 hover:text-[#f2b022]`;
 
 function Classes() {
   return (

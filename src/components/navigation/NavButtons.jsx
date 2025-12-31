@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { FaBars, FaRegUser, FaChartBar, FaPlus } from "react-icons/fa6";
 
-const btnStyles = `hover:text-red text-white transition-colors duration-300 focus`;
+const btnStyles = `hover:text-[#f2b022] text-white transition-colors duration-300 focus`;
 
 function NavButtons({ onToggleNav, onToggleSidebar }) {
   return (

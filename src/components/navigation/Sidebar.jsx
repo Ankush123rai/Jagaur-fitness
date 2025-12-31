@@ -78,22 +78,22 @@ function Sidebar({ isSidebarOpen, handleToggleSidebar }) {
         <div className="flex flex-col items-start gap-2">
           <Link
             to="/"
-            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-red"
+            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-[#f2b022]"
           >
-            <FaLocationDot className="text-red" />
+            <FaLocationDot className="text-[#f2b022]" />
             7th Golestan St, Pasdaran St, Tehran
           </Link>
           <Link
             to="tel:+982122542971"
-            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-red"
+            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-[#f2b022]"
           >
-            <FaPhone className="text-red" /> (+98-21) 22542971
+            <FaPhone className="text-[#f2b022]" /> (+98-21) 22542971
           </Link>
           <Link
             to="mailto:example@gymate.com"
-            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-red"
+            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-[#f2b022]"
           >
-            <FaEnvelope className="text-red" /> example@gymate.com
+            <FaEnvelope className="text-[#f2b022]" /> example@gymate.com
           </Link>
         </div>
       </section>

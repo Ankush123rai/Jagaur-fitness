@@ -12,7 +12,7 @@ function PrimaryButton({ to = "/", borderColor = "gray", children }) {
       }`}
     >
       {children}
-      <FaArrowRight className="h-auto w-3.5 text-red" />
+      <FaArrowRight className="h-auto w-3.5 text-[#f2b022]" />
     </Link>
   );
 }

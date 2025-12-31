@@ -62,10 +62,10 @@ function Calculator() {
       </div>
       <div className="flex flex-col gap-4 lg:flex-row lg:gap-0">
         <p className="font-medium text-white lg:basis-44">
-          Your BMI is: <span className="text-red">{bmi || ""}</span>
+          Your BMI is: <span className="text-[#f2b022]">{bmi || ""}</span>
         </p>
         <p className="font-medium text-white">
-          Your weight is: <span className="text-red">{status}</span>
+          Your weight is: <span className="text-[#f2b022]">{status}</span>
         </p>
       </div>
       <button className="focus bg-gray-500 px-6 py-3 font-bold uppercase text-white">

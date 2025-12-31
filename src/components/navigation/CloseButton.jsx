@@ -4,7 +4,7 @@ function CloseButton({ onClick }) {
   return (
     <button
       onClick={onClick}
-      className="focus text-red absolute right-9 top-8 z-50 h-8 w-8 cursor-pointer "
+      className="focus text-[#f2b022] absolute right-9 top-8 z-50 h-8 w-8 cursor-pointer "
     >
       <FaXmark className="h-auto w-full" />
     </button>
