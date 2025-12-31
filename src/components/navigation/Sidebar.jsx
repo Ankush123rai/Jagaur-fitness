@@ -81,19 +81,20 @@ function Sidebar({ isSidebarOpen, handleToggleSidebar }) {
             className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-[#f2b022]"
           >
             <FaLocationDot className="text-[#f2b022]" />
-            7th Golestan St, Pasdaran St, Tehran
+            Koramangala, Maruthinagar, Bengaluru
           </Link>
           <Link
-            to="tel:+982122542971"
+            to="tel:+91 98440 55525"
             className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-[#f2b022]"
           >
-            <FaPhone className="text-[#f2b022]" /> (+98-21) 22542971
+            <FaPhone className="text-[#f2b022]" /> +91 98440 55525
+
           </Link>
           <Link
-            to="mailto:example@gymate.com"
+            to="jaguarfitness2@gmail.com"
             className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-[#f2b022]"
           >
-            <FaEnvelope className="text-[#f2b022]" /> example@gymate.com
+            <FaEnvelope className="text-[#f2b022]" /> jaguarfitness2@gmail.com
           </Link>
         </div>
       </section>

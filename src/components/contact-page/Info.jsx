@@ -16,10 +16,10 @@ function Info() {
       </p>
       <div className="grid 2xl:grid-cols-2 2xl:gap-y-8">
         <div>
-          <h4 className={headingStyles}>Tehran, Iran</h4>
+          <h4 className={headingStyles}>Karnataka, India</h4>
           <address className="font-medium not-italic text-gray-300">
-            7th Golestan St,
-            <br /> Pasdaran St, Tehran
+          Koramangala, Maruthinagar, Bengaluru, 
+            <br /> Karnataka 560034
           </address>
         </div>
         <div>
@@ -34,16 +34,16 @@ function Info() {
         <div>
           <h4 className={headingStyles}>Information</h4>
           <a
-            href="tel:+98-21-225-429-71"
+            href="tel:+91 98440 55525"
             className="block font-medium text-gray-300"
           >
-            +98-21-225-429-71
+            +91 98440 55525
           </a>
           <a
-            href="mailto:example@gymate.com"
+            href="jaguarfitness2@gmail.com"
             className="block font-medium text-gray-300"
           >
-            example@gymate.com
+            jaguarfitness2@gmail.com
           </a>
         </div>
         <div>

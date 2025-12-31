@@ -5,7 +5,7 @@ import Share from "./Share";
 
 function Hero() {
   return (
-    <section className="relative z-[2] mt-[-93px] flex h-[110dvh] items-center bg-[url('./images/hero/bg-hero.webp')] bg-cover bg-[20%] px-20 text-center xl:text-left">
+    <section className="relative z-[2] mt-[-93px] flex h-[110dvh] items-center bg-[url('./images/hero/jaguarBg.jpeg')] bg-cover bg-[20%] px-20 text-center xl:text-left">
       <div
         className="3xl:before:clip-path-hero 3xl:after:clip-path-hero container relative ml-10 flex h-full items-center
         justify-end xsm:ml-auto

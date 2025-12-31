@@ -1,19 +1,19 @@
 const slides = [
   {
     quote:
-      "I've been a member of Gymate for the past 6 months and it has been an amazing experience. The trainers are knowledgeable and supportive, the equipment is top-notch, and the community of members is friendly and encouraging.",
+      "I've been a member of Jaguar for the past 6 months and it has been an amazing experience. The trainers are knowledgeable and supportive, the equipment is top-notch, and the community of members is friendly and encouraging.",
     name: "James Anderson",
     desc: "Sportsman",
   },
   {
     quote:
-      "I've been a member of Gymate for the past 6 months and it has been an amazing experience. The trainers are knowledgeable and supportive, the equipment is top-notch, and the community of members is friendly and encouraging.",
+      "I've been a member of Jaguar for the past 6 months and it has been an amazing experience. The trainers are knowledgeable and supportive, the equipment is top-notch, and the community of members is friendly and encouraging.",
     name: "Ketty Mario",
     desc: "Body Builder",
   },
   {
     quote:
-      "I've been a member of Gymate for the past 6 months and it has been an amazing experience. The trainers are knowledgeable and supportive, the equipment is top-notch, and the community of members is friendly and encouraging.",
+      "I've been a member of Jaguar for the past 6 months and it has been an amazing experience. The trainers are knowledgeable and supportive, the equipment is top-notch, and the community of members is friendly and encouraging.",
     name: "Susan Brown",
     desc: "Sportsman",
   },
