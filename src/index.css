@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 45 10% 95%;
+
+    --card: 0 0% 8%;
+    --card-foreground: 45 10% 95%;
+
+    --popover: 0 0% 8%;
+    --popover-foreground: 45 10% 95%;
+
+    --primary: 43 74% 49%;
+    --primary-foreground: 0 0% 4%;
+
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 45 10% 95%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 43 74% 49%;
+    --accent-foreground: 0 0% 4%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 15%;
+    --ring: 43 74% 49%;
+
+    --radius: 0.5rem;
+
+    /* Custom Jaguar Fitness tokens */
+    --gold: 43 74% 49%;
+    --gold-light: 43 80% 60%;
+    --gold-dark: 43 70% 35%;
+    --dark-surface: 0 0% 6%;
+    --darker-surface: 0 0% 3%;
+    
+    /* Gradients */
+    --gradient-gold: linear-gradient(135deg, hsl(43, 74%, 49%) 0%, hsl(43, 80%, 60%) 50%, hsl(43, 70%, 35%) 100%);
+    --gradient-dark: linear-gradient(180deg, hsl(0, 0%, 4%) 0%, hsl(0, 0%, 8%) 100%);
+    --gradient-gold-text: linear-gradient(90deg, hsl(43, 74%, 49%) 0%, hsl(43, 80%, 65%) 100%);
+    
+    /* Shadows */
+    --shadow-gold: 0 0 30px hsla(43, 74%, 49%, 0.3);
+    --shadow-gold-intense: 0 0 50px hsla(43, 74%, 49%, 0.5);
+  }
+
+  .dark {
+    --background: 0 0% 4%;
+    --foreground: 45 10% 95%;
+  }
+}
+
+
+@layer base {
+  /* Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(218, 162, 8);
+  }
+
+  
+
+  /* Chrome, Edge and Safari */
+  *::-webkit-scrollbar {
+    @apply h-[10px] w-[10px];
+  }
+  *::-webkit-scrollbar-thumb {
+    @apply rounded-3xl bg-red hover:bg-gray-300;
+  }
+  *::-webkit-scrollbar-track {
+    @apply rounded-3xl bg-gray-100;
+  }
+}
+
+
+@layer components {
+  .focus {
+    @apply rounded-sm ring-offset-4
+    ring-offset-transparent transition-all duration-300 focus-within:outline-none focus-within:ring-2
+    focus-within:ring-red/50 focus:outline-none focus:ring-2 focus:ring-red/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red/50;
+  }
+
+  .gradient-gold-bg {
+    background: var(--gradient-gold);
+  }
+}
+
+@layer utilities {
+  .clip-path-hero {
+    clip-path: polygon(0 0, 60% 0, 100% 100%, 30% 100%);
+  }
+  .clip-path-left {
+    clip-path: polygon(0 20%, 100% 0%, 100% 100%, 0% 100%);
+  }
+  .clip-path-right {
+    clip-path: polygon(0 0, 100% 20%, 100% 100%, 0% 100%);
+  }
+  .clip-path-hexagon {
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+  }
+  .clip-path-hexagon-fix {
+    clip-path: polygon(0 0, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+  .rotate-x-180 {
+    transform: rotateX(180deg);
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .perspective {
+    perspective: 100000px;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+}
