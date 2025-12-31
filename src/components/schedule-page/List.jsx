@@ -26,7 +26,7 @@ function List({ selectedDay }) {
 
           <Link
             to="/contact"
-            className="self-center rounded-full bg-gray-400 p-3 text-sm font-bold text-white transition-all duration-300 hover:bg-red"
+            className="self-center rounded-full bg-gray-400 p-3 text-sm font-bold text-white transition-all duration-300 hover:gradient-gold-bg"
           >
             Join Now
           </Link>

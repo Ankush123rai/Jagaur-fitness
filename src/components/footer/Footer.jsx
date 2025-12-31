@@ -6,7 +6,7 @@ import Hours from "./Hours";
 
 function Footer() {
   return (
-    <footer className="px-6 py-32 shadow-2xl">
+    <footer className="px-6 py-8 shadow-2xl">
       <div className="container grid gap-12 xl:grid-cols-2 2xl:grid-cols-3">
         <div className="space-y-10">
           <Title />

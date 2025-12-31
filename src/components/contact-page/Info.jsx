@@ -1,6 +1,6 @@
 import SocialLinks from "../footer/SocialLinks";
 
-const headingStyles = `relative mb-4 mt-6 pb-2 text-xl font-bold capitalize before:absolute before:bottom-0 before:h-1 before:w-16 before:bg-red`;
+const headingStyles = `relative mb-4 mt-6 pb-2 text-xl font-bold capitalize before:absolute before:bottom-0 before:h-1 before:w-16 before:gradient-gold-bg`;
 
 function Info() {
   return (

@@ -4,16 +4,16 @@ function Copyright() {
   return (
     <div className="font-medium text-gray-300">
       <p className=" ">
-        Privacy Policy | &copy; <span>{new Date().getFullYear()}</span> Gymat
+        Privacy Policy | &copy; <span>{new Date().getFullYear()}</span> Jaguar Fitness
       </p>
       <p>
         Designed by{" "}
         <Link
-          to="https://www.radiustheme.com/"
+          to="https://www.linkedin.com/in/ankush-rai-7733871b5/"
           target="_blank"
           className="focus text-[#f2b022]"
         >
-          RadiusTheme
+          Ankush Rai
         </Link>
       </p>
     </div>

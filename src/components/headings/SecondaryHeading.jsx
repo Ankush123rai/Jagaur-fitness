@@ -18,7 +18,7 @@ function SecondaryHeading({
         ? "bg-[url('./images/heading/bg-white-title.svg')]"
         : bgColor === "black"
           ? "bg-[url('./images/heading/bg-black-title.svg')]"
-          : "bg-[url('./images/heading/bg-red-title.svg')]"
+          : "bg-[url('./images/heading/gradient-gold-bg-title.svg')]"
     }`}
     >
       {children}

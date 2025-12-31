@@ -15,7 +15,7 @@ function Classes() {
         ></div>
         <div className="absolute bottom-0 z-10 mb-5 ml-5 cursor-text space-y-2 text-white">
           <h4 className="text-3xl font-bold">Cycling</h4>
-          <p className="bg-red px-3 py-0.5">Wednesday: 9:00am-10:00am</p>
+          <p className="gradient-gold-bg px-3 py-0.5">Wednesday: 9:00am-10:00am</p>
         </div>
       </div>
 
@@ -28,7 +28,7 @@ function Classes() {
         ></div>
         <div className="absolute bottom-0 z-10 mb-5 ml-5 cursor-text space-y-2 text-white">
           <h4 className="text-3xl font-bold">Karate</h4>
-          <p className="whitespace-nowrap bg-red px-3 py-0.5">
+          <p className="whitespace-nowrap gradient-gold-bg px-3 py-0.5">
             Friday: 10:00am-11:00am
           </p>
         </div>
@@ -43,7 +43,7 @@ function Classes() {
         ></div>
         <div className="absolute bottom-0 z-10 mb-5 ml-5 cursor-text space-y-2 text-white">
           <h4 className="text-3xl font-bold">Power</h4>
-          <p className="whitespace-nowrap bg-red px-3 py-0.5">
+          <p className="whitespace-nowrap gradient-gold-bg px-3 py-0.5">
             Saturday: 9:00am-10:00am
           </p>
         </div>
@@ -58,7 +58,7 @@ function Classes() {
         ></div>
         <div className="absolute bottom-0 z-10 mb-5 ml-5 cursor-text space-y-2 text-white">
           <h4 className="text-3xl font-bold">Meditation</h4>
-          <p className="whitespace-nowrap bg-red px-3 py-0.5">
+          <p className="whitespace-nowrap gradient-gold-bg px-3 py-0.5">
             Friday: 1:00pm-2:00pm
           </p>
         </div>
@@ -73,7 +73,7 @@ function Classes() {
         ></div>
         <div className="absolute bottom-0 z-10 mb-5 ml-5 cursor-text space-y-2 text-white">
           <h4 className="text-3xl font-bold">Martial Arts</h4>
-          <p className="whitespace-nowrap bg-red px-3 py-0.5">
+          <p className="whitespace-nowrap gradient-gold-bg px-3 py-0.5">
             Sunday: 6:00pm-7:00pm
           </p>
         </div>
@@ -88,7 +88,7 @@ function Classes() {
         ></div>
         <div className="absolute bottom-0 z-10 mb-5 ml-5 cursor-text space-y-2 text-white">
           <h4 className="text-3xl font-bold">Workout</h4>
-          <p className="bg-red px-3 py-0.5">Monday: 4:00pm-5:00pm</p>
+          <p className="gradient-gold-bg px-3 py-0.5">Monday: 4:00pm-5:00pm</p>
         </div>
       </div>
     </div>

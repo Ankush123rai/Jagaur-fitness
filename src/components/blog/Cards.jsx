@@ -12,7 +12,7 @@ const backStyles = {
   date: `inline-block rounded-2xl border border-white px-2 py-1 text-xs font-medium text-white`,
 };
 
-const linkStyles = `inline-block bg-red px-4 py-2 text-xs font-bold uppercase text-white`;
+const linkStyles = `inline-block gradient-gold-bg px-4 py-2 text-xs font-bold uppercase text-white`;
 
 function Cards() {
   return (

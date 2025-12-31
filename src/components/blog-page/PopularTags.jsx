@@ -1,11 +1,11 @@
-const btnStyles = `bg-white px-1.5 py-1 font-medium transition-all hover:bg-red hover:text-white`;
+const btnStyles = `bg-white px-1.5 py-1 font-medium transition-all hover:gradient-gold-bg hover:text-white`;
 
 function PopularTags() {
   return (
     <div className="space-x-1.5 space-y-1.5 bg-gray-50 p-6">
       <h3
         className="relative mb-4 pb-2 
-text-xl font-bold before:absolute before:bottom-0 before:h-1 before:w-16 before:bg-red"
+text-xl font-bold before:absolute before:bottom-0 before:h-1 before:w-16 before:gradient-gold-bg"
       >
         Popular Tags
       </h3>
