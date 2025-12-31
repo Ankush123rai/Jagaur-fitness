@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 
-const linkStyles = "hover:text-red focus:text-red focus";
-// ring-offset-gray-600
+const linkStyles = "hover:text-[#f2b022] focus:text-[#f2b022] focus";
 
 function NavLinks({ onToggleNav, styles }) {
   return (
@@ -21,11 +20,11 @@ function NavLinks({ onToggleNav, styles }) {
           Gallery
         </Link>
       </li>
-      <li>
+      {/* <li>
         <Link to="/schedule" className={linkStyles} onClick={onToggleNav}>
           Schedule
         </Link>
-      </li>
+      </li> */}
       <li>
         <Link to="/blog" className={linkStyles} onClick={onToggleNav}>
           Blog

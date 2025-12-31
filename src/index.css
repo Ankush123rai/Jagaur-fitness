@@ -84,13 +84,23 @@
 
 @layer components {
   .focus {
-    @apply rounded-sm ring-offset-4
+    @apply rounded-sm ring-offset-1
     ring-offset-transparent transition-all duration-300 focus-within:outline-none focus-within:ring-2
-    focus-within:ring-red/50 focus:outline-none focus:ring-2 focus:ring-red/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red/50;
+    focus-within:ring-[#f2b022]/50 focus:outline-none focus:ring-2 focus:ring-[#f2b022]/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f2b022]/50;
   }
+
+
+  
 
   .gradient-gold-bg {
     background: var(--gradient-gold);
+  }
+
+  .gradient-text {
+    background: var(--gradient-gold-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 }
 

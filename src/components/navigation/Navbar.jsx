@@ -43,7 +43,12 @@ function Navigation() {
           stickyNav ? "sticky top-0 bg-gray-600" : "relative"
         } z-50 flex items-center justify-between gap-4 px-8 py-2`}
       >
+        <div className="flex gap-2 items-center">
         <Logo size="w-16 rounded-full"/>
+        <span className="font-display text-xl gradient-text hidden sm:block">
+              JAGUAR FITNESS
+            </span>
+        </div>
 
         <NavLinks styles="3xl:flex hidden gap-6 font-medium text-white" />
 
